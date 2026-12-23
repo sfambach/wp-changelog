@@ -66,6 +66,10 @@ Configure under **Settings → Change Log**:
 * Manual Change Log blocks on a page take precedence over the global table
 * Live preview at the bottom of the block editor when global mode applies
 
+### Abilities (MCP)
+
+On sites with the WordPress Abilities API the plugin registers `wpc/add-note`: it appends one entry (date, comment, current user) to the first Log-Liste block of a post without the client reading or sending the post. Optional text replacements (`search`, `replace`, `count`) go into the same write and abort everything if a count differs. `dry_run` defaults to `true`; the same date and comment are never added twice. Needs `edit_post` on that post.
+
 ### Translations
 
 German (`de_DE`) translations are included for the admin settings page, block editor UI, and frontend table output.
