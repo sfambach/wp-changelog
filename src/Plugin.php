@@ -112,6 +112,7 @@ class Plugin {
 		$this->block_registry->register();
 		$this->settings->register();
 		$this->global_change_log->register();
+		( new NoteAbility() )->register();
 	}
 
 	/**
